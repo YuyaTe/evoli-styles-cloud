@@ -2,6 +2,2012 @@
   "version": 1,
   "styles": [
     {
+      "id": "fire_basic_pack3434_pink",
+      "category": "fire",
+      "name": "Basic Pack3434 Pink",
+      "sha256": "190a0c80c47ff53e966e4e78524329707eac1c8fe5beafbb783cb9e1da78e6e1",
+      "size": 7947,
+      "added": "2026-12-23",
+      "by": "Gonas",
+      "preview": "previews/fire_basic_pack3434_pink.png"
+    },
+    {
+      "id": "glowstone_basic_pack3434_pink",
+      "category": "glowstone",
+      "name": "Basic Pack3434 Pink",
+      "sha256": "80d73d718646023c2122ee496889e37eceab17f9be06ffb3f0bc04ad6912ff56",
+      "size": 1935,
+      "added": "2026-12-23",
+      "by": "Gonas",
+      "preview": "previews/glowstone_basic_pack3434_pink.png"
+    },
+    {
+      "id": "crystal_basic_pack3434_pink",
+      "category": "crystal",
+      "name": "Basic Pack3434 Pink",
+      "sha256": "d527980352190e0270d4b9f8edaa63792351513dfae94672e67adbe96068afe4",
+      "size": 2413,
+      "added": "2026-12-23",
+      "by": "Gonas",
+      "preview": "previews/crystal_basic_pack3434_pink.png"
+    },
+    {
+      "id": "cobweb_basic_pack3434_pink",
+      "category": "cobweb",
+      "name": "Basic Pack3434 Pink",
+      "sha256": "1daf8a1ead4c7d05e4176d3ed85b44802e3528698607454977f95c4069feb600",
+      "size": 679,
+      "added": "2026-12-23",
+      "by": "Gonas",
+      "preview": "previews/cobweb_basic_pack3434_pink.png"
+    },
+    {
+      "id": "pearl_basic_pack3434_pink",
+      "category": "pearl",
+      "name": "Basic Pack3434 Pink",
+      "sha256": "0b2e924dff9f2b16ac6294de3e8b9341ef9b03961949b7dbbc9303a6f05d327c",
+      "size": 981,
+      "added": "2026-12-23",
+      "by": "Gonas",
+      "preview": "previews/pearl_basic_pack3434_pink.png"
+    },
+    {
+      "id": "gap_basic_pack3434_pink",
+      "category": "gap",
+      "name": "Basic Pack3434 Pink",
+      "sha256": "96c6e65848acd29af66d7249d3d421bae267a87fba5870e5dd72721b0801de56",
+      "size": 574,
+      "added": "2026-12-23",
+      "by": "Gonas",
+      "preview": "previews/gap_basic_pack3434_pink.png"
+    },
+    {
+      "id": "mace_basic_pack3434_pink",
+      "category": "mace",
+      "name": "Basic Pack3434 Pink",
+      "sha256": "caddc1822f447f78e66589882cb6a646af7db2ad42c41d822395707e9ad4d15d",
+      "size": 883,
+      "added": "2026-12-23",
+      "by": "Gonas",
+      "preview": "previews/mace_basic_pack3434_pink.png"
+    },
+    {
+      "id": "sword_basic_pack3434_pink",
+      "category": "sword",
+      "name": "Basic Pack3434 Pink",
+      "sha256": "6304d190f96f96cee26f712afa0cf8fbe484ca80c55b2a9236d7775421c33902",
+      "size": 960,
+      "added": "2026-12-23",
+      "by": "Gonas",
+      "preview": "previews/sword_basic_pack3434_pink.png"
+    },
+    {
+      "id": "totem_basic_pack3434_pink",
+      "category": "totem",
+      "name": "Basic Pack3434 Pink",
+      "sha256": "0b3cdae01913cf87a47c911237e7505dfe78c2365e11cbe73bf724b0c8b6a4e8",
+      "size": 1262,
+      "added": "2026-12-23",
+      "by": "Gonas",
+      "preview": "previews/totem_basic_pack3434_pink.png"
+    },
+    {
+      "id": "crosshair_basic_pack3434_pink",
+      "category": "crosshair",
+      "name": "Basic Pack3434 Pink",
+      "sha256": "94280c67063ef6bfa3896b6c5ac5f1b558edeb07f9ab3f67c12f66b23624f474",
+      "size": 537,
+      "added": "2026-12-23",
+      "by": "Gonas",
+      "preview": "previews/crosshair_basic_pack3434_pink.png"
+    },
+    {
+      "id": "hearts_basic_pack3434_pink",
+      "category": "hearts",
+      "name": "Basic Pack3434 Pink",
+      "sha256": "6a5afbe3afa79d7a8758cfb77d0c75e60a0b6ce81865442a4219304c25c40eb9",
+      "size": 21068,
+      "added": "2026-12-23",
+      "by": "Gonas",
+      "preview": "previews/hearts_basic_pack3434_pink.png"
+    },
+    {
+      "id": "hotbar_basic_pack3434_pink",
+      "category": "hotbar",
+      "name": "Basic Pack3434 Pink",
+      "sha256": "ec7bf5534450ee2504342b3c457f7b37875584b4eacee1747813d7e446ad9fe9",
+      "size": 826,
+      "added": "2026-12-23",
+      "by": "Gonas",
+      "preview": "previews/hotbar_basic_pack3434_pink.png"
+    },
+    {
+      "id": "hotbar_default_dark_mode_1_21_11_2026_2_0",
+      "category": "hotbar",
+      "name": "Default-Dark-Mode-1.21.11-2026.2.0",
+      "sha256": "78eac569216cf28292c028b839dfdeadbaacefa49434e24f0ce0fb2ebd39f55d",
+      "size": 11422,
+      "added": "2026-12-23",
+      "by": "nebulr",
+      "preview": "previews/hotbar_default_dark_mode_1_21_11_2026_2_0.png"
+    },
+    {
+      "id": "shield_default_dark_mode_1_21_11_2026_2_0",
+      "category": "shield",
+      "name": "Default-Dark-Mode-1.21.11-2026.2.0",
+      "sha256": "46e78b6700bc5ed6b21b8c8585deb936a3cdddd7ded2591f00e4431367d8484e",
+      "size": 7475,
+      "added": "2026-12-23",
+      "by": "nebulr",
+      "preview": "previews/shield_default_dark_mode_1_21_11_2026_2_0.png"
+    },
+    {
+      "id": "inventory_default_dark_mode_1_21_11_2026_2_0",
+      "category": "inventory",
+      "name": "Default-Dark-Mode-1.21.11-2026.2.0",
+      "sha256": "dad6dc75643b4a10678c03d91e9d15b45b5f892171058242faa59cc4050b1aba",
+      "size": 9297,
+      "added": "2026-12-23",
+      "by": "nebulr",
+      "preview": "previews/inventory_default_dark_mode_1_21_11_2026_2_0.png"
+    },
+    {
+      "id": "glowstone_doktor_jo",
+      "category": "glowstone",
+      "name": "Doktor Jo / Haimiya",
+      "sha256": "5c2a6db25875c1ef5302cafea0f1635f9c0a5551cc0693ccda526501649a5d7a",
+      "size": 1164,
+      "added": "2026-12-23",
+      "by": "Shymaa",
+      "preview": "previews/glowstone_doktor_jo.png"
+    },
+    {
+      "id": "obsidian_doktor_jo",
+      "category": "obsidian",
+      "name": "Doktor Jo / Haimiya",
+      "sha256": "6724d681902d71ba3d4ef965a66f9fd52d8ce198e0c1041a0fca670e5bab55b7",
+      "size": 811,
+      "added": "2026-12-23",
+      "by": "Shymaa",
+      "preview": "previews/obsidian_doktor_jo.png"
+    },
+    {
+      "id": "anchor_doktor_jo",
+      "category": "anchor",
+      "name": "Doktor Jo / Haimiya",
+      "sha256": "304c060b7178ad29793736a71f43ac3e17a303601407a57a83dcd5fadb9fd170",
+      "size": 20079,
+      "added": "2026-12-23",
+      "by": "Shymaa",
+      "preview": "previews/anchor_doktor_jo.png"
+    },
+    {
+      "id": "pearl_doktor_jo",
+      "category": "pearl",
+      "name": "Doktor Jo / Haimiya",
+      "sha256": "c8f2904be89a0dd67c78a78bd6855f8947ef70c9fcfd9c00e63ab0bd2cbc9285",
+      "size": 1527,
+      "added": "2026-12-23",
+      "by": "Shymaa",
+      "preview": "previews/pearl_doktor_jo.png"
+    },
+    {
+      "id": "gap_doktor_jo",
+      "category": "gap",
+      "name": "Doktor Jo / Haimiya",
+      "sha256": "8accf02c5e9521009a7bb5f6df1cc8afa46240b8df9ea21c8964a2763cc3ff5c",
+      "size": 821,
+      "added": "2026-12-23",
+      "by": "Shymaa",
+      "preview": "previews/gap_doktor_jo.png"
+    },
+    {
+      "id": "sword_doktor_jo",
+      "category": "sword",
+      "name": "Doktor Jo / Haimiya",
+      "sha256": "37ed73eb42e5caa61ee79380461c52f07f2ba41ce14ce48d7b04e0d99ddcd02d",
+      "size": 1361,
+      "added": "2026-12-23",
+      "by": "Shymaa",
+      "preview": "previews/sword_doktor_jo.png"
+    },
+    {
+      "id": "totem_doktor_jo",
+      "category": "totem",
+      "name": "Doktor Jo / Haimiya",
+      "sha256": "4c5c9a3eff99d78156f1352ca868f479f595ddeb5221e57b69d077e48c0780ec",
+      "size": 319389,
+      "added": "2026-12-23",
+      "by": "Shymaa",
+      "preview": "previews/totem_doktor_jo.png"
+    },
+    {
+      "id": "crystal_doktor_jo",
+      "category": "crystal",
+      "name": "Doktor Jo / Haimiya",
+      "sha256": "8a14aedffcbeb75951ef18d7606df7a806d89269047bdb60fd57a09e41ee7569",
+      "size": 2825,
+      "added": "2026-12-23",
+      "by": "Shymaa",
+      "preview": "previews/crystal_doktor_jo.png"
+    },
+    {
+      "id": "inventory_doktor_jo",
+      "category": "inventory",
+      "name": "Doktor Jo / Haimiya",
+      "sha256": "4291aa43ea92adecd5dcb1c8899ed0766974f87d4e1fd9fb8127f8325d5932cf",
+      "size": 16541,
+      "added": "2026-12-23",
+      "by": "Shymaa",
+      "preview": "previews/inventory_doktor_jo.png"
+    },
+    {
+      "id": "armor_doktor_jo",
+      "category": "armor",
+      "name": "Doktor Jo / Haimiya",
+      "sha256": "549f4dab1491807922a904129c551ea3bfb9737a0a8e616f8a99c55139ad46e7",
+      "size": 1872,
+      "added": "2026-12-23",
+      "by": "Shymaa",
+      "preview": "previews/armor_doktor_jo.png"
+    },
+    {
+      "id": "hotbar_doktor_jo",
+      "category": "hotbar",
+      "name": "Doktor Jo / Haimiya",
+      "sha256": "a7cfc106104114326d03f35115d4cd09cf0f7f3d9d1f59013fe3b4628bc40741",
+      "size": 54736,
+      "added": "2026-12-23",
+      "by": "Shymaa",
+      "preview": "previews/hotbar_doktor_jo.png"
+    },
+    {
+      "id": "hearts_doktor_jo",
+      "category": "hearts",
+      "name": "Doktor Jo / Haimiya",
+      "sha256": "f877786e79edd8c475a7eb7c2f88ef40f7e7f066f379ea0fe0950b7528e57e5a",
+      "size": 1812,
+      "added": "2026-12-23",
+      "by": "Shymaa",
+      "preview": "previews/hearts_doktor_jo.png"
+    },
+    {
+      "id": "sky_doktor_jo",
+      "category": "sky",
+      "name": "Doktor Jo / Haimiya",
+      "sha256": "d29b5dd49f133b68e5ad78a07a315626b981b73ff6c5a5cb86531b55a8391a20",
+      "size": 16634935,
+      "added": "2026-12-23",
+      "by": "Shymaa",
+      "preview": "previews/sky_doktor_jo.png"
+    },
+    {
+      "id": "sky_dramatic_skys_demo_1_5_3_36_2",
+      "category": "sky",
+      "name": "Dramatic Skys Demo 1.5.3.36.2",
+      "sha256": "27f388d271478ae826d914d390c0fbd328c174dccff262e974fda0397be02da8",
+      "size": 7473122,
+      "added": "2026-12-23",
+      "by": "thebaum64",
+      "preview": "previews/sky_dramatic_skys_demo_1_5_3_36_2.png"
+    },
+    {
+      "id": "deepslate_eu_s_x_7_1_1_21_3",
+      "category": "deepslate",
+      "name": "Eu's X 7.1 [1.21.3]",
+      "sha256": "5cfa3cdd94fc96c20c2549ecb6e4fb6914cba9b61c78e218ccdc792a26032dc4",
+      "size": 1128,
+      "added": "2026-12-23",
+      "by": "Eutatsu",
+      "preview": "previews/deepslate_eu_s_x_7_1_1_21_3.png"
+    },
+    {
+      "id": "armor_eu_s_x_7_1_1_21_3",
+      "category": "armor",
+      "name": "Eu's X 7.1 [1.21.3]",
+      "sha256": "5a7e8393b35572f27bf3ccb6203e3326f4534ad7777edfd421b1e013a58d38a3",
+      "size": 15885,
+      "added": "2026-12-23",
+      "by": "Eutatsu",
+      "preview": "previews/armor_eu_s_x_7_1_1_21_3.png"
+    },
+    {
+      "id": "elytra_eu_s_x_7_1_1_21_3",
+      "category": "elytra",
+      "name": "Eu's X 7.1 [1.21.3]",
+      "sha256": "dfa1a05c6f2f95eebde3fd496722b2009c8eb8d906a4b69b5e2ce2a0017ffe0e",
+      "size": 1477,
+      "added": "2026-12-23",
+      "by": "Eutatsu",
+      "preview": "previews/elytra_eu_s_x_7_1_1_21_3.png"
+    },
+    {
+      "id": "inventory_eu_s_x_7_1_1_21_3",
+      "category": "inventory",
+      "name": "Eu's X 7.1 [1.21.3]",
+      "sha256": "ebb2cb1fcc51ee3b6c0f2cd612ac131d299d493590876d0dc814f1d0dc347401",
+      "size": 5505,
+      "added": "2026-12-23",
+      "by": "Eutatsu",
+      "preview": "previews/inventory_eu_s_x_7_1_1_21_3.png"
+    },
+    {
+      "id": "crosshair_eu_s_x_7_1_1_21_3",
+      "category": "crosshair",
+      "name": "Eu's X 7.1 [1.21.3]",
+      "sha256": "eadfb54ad45770519942094044132ac1974cd3209424603f38f600995fe1c1fb",
+      "size": 513,
+      "added": "2026-12-23",
+      "by": "Eutatsu",
+      "preview": "previews/crosshair_eu_s_x_7_1_1_21_3.png"
+    },
+    {
+      "id": "hearts_eu_s_x_7_1_1_21_3",
+      "category": "hearts",
+      "name": "Eu's X 7.1 [1.21.3]",
+      "sha256": "4d3472d5af6e7e4156b9e94b7a3dbb54b62882a92c4236cdccecab4b8ca57bbc",
+      "size": 20840,
+      "added": "2026-12-23",
+      "by": "Eutatsu",
+      "preview": "previews/hearts_eu_s_x_7_1_1_21_3.png"
+    },
+    {
+      "id": "hotbar_eu_s_x_7_1_1_21_3",
+      "category": "hotbar",
+      "name": "Eu's X 7.1 [1.21.3]",
+      "sha256": "ad7b1d33e61988aea09519e5741dfa9ec81b4bf7390536158dd69931571f3af8",
+      "size": 2748,
+      "added": "2026-12-23",
+      "by": "Eutatsu",
+      "preview": "previews/hotbar_eu_s_x_7_1_1_21_3.png"
+    },
+    {
+      "id": "axe_eu_s_x_7_1_1_21_3",
+      "category": "axe",
+      "name": "Eu's X 7.1 [1.21.3]",
+      "sha256": "f84a91a2ea23ef015ecfd6469c7c3fccb8b1359f951e46b333f28f6e4ce4fe74",
+      "size": 3192,
+      "added": "2026-12-23",
+      "by": "Eutatsu",
+      "preview": "previews/axe_eu_s_x_7_1_1_21_3.png"
+    },
+    {
+      "id": "pickaxe_eu_s_x_7_1_1_21_3",
+      "category": "pickaxe",
+      "name": "Eu's X 7.1 [1.21.3]",
+      "sha256": "8aa75968ecc0adf8e7bd5ef84c51b669307e47f86f4463d83364b47ed9ca0171",
+      "size": 3569,
+      "added": "2026-12-23",
+      "by": "Eutatsu",
+      "preview": "previews/pickaxe_eu_s_x_7_1_1_21_3.png"
+    },
+    {
+      "id": "sword_eu_s_x_7_1_1_21_3",
+      "category": "sword",
+      "name": "Eu's X 7.1 [1.21.3]",
+      "sha256": "4a223a0390364b12aac223ab3d5f91ef4d9655a682f52058eb9107dd77470696",
+      "size": 3317,
+      "added": "2026-12-23",
+      "by": "Eutatsu",
+      "preview": "previews/sword_eu_s_x_7_1_1_21_3.png"
+    },
+    {
+      "id": "pearl_eu_s_x_7_1_1_21_3",
+      "category": "pearl",
+      "name": "Eu's X 7.1 [1.21.3]",
+      "sha256": "4ba4a47350393ba77dbfa7b446db57625e92d396431f24bc3201f51b708c3d87",
+      "size": 750,
+      "added": "2026-12-23",
+      "by": "Eutatsu",
+      "preview": "previews/pearl_eu_s_x_7_1_1_21_3.png"
+    },
+    {
+      "id": "xpbottle_eu_s_x_7_1_1_21_3",
+      "category": "xpbottle",
+      "name": "Eu's X 7.1 [1.21.3]",
+      "sha256": "b6e920d683e09c4a7851bd89c7869651ac1d46ce6fab4b3f4dd039714234f4b6",
+      "size": 763,
+      "added": "2026-12-23",
+      "by": "Eutatsu",
+      "preview": "previews/xpbottle_eu_s_x_7_1_1_21_3.png"
+    },
+    {
+      "id": "gap_eu_s_x_7_1_1_21_3",
+      "category": "gap",
+      "name": "Eu's X 7.1 [1.21.3]",
+      "sha256": "4a3156b82e01293ec12617d4d6aee4998f6facee8a6206b6646e610572443051",
+      "size": 740,
+      "added": "2026-12-23",
+      "by": "Eutatsu",
+      "preview": "previews/gap_eu_s_x_7_1_1_21_3.png"
+    },
+    {
+      "id": "totem_evernight_totem_animation",
+      "category": "totem",
+      "name": "Evernight Totem Animation",
+      "sha256": "8dd535f7510dd347da8eb02a010871d713a3c72c11b526f4894b863345f93359",
+      "size": 1335396,
+      "added": "2026-12-23",
+      "by": "ShorkBee",
+      "preview": "previews/totem_evernight_totem_animation.png"
+    },
+    {
+      "id": "rails_faithful_64x_december_2025_release",
+      "category": "rails",
+      "name": "Faithful 64x - December 2025 Release",
+      "sha256": "982634f503c2854771ce11dd1b0699b997318d69a66f66e41d72ba3f300c16e7",
+      "size": 10915,
+      "added": "2026-12-23",
+      "by": "Faithful Resource Pack",
+      "preview": "previews/rails_faithful_64x_december_2025_release.png"
+    },
+    {
+      "id": "deepslate_faithful_64x_december_2025_release",
+      "category": "deepslate",
+      "name": "Faithful 64x - December 2025 Release",
+      "sha256": "98868c8c95cb41c9f77153bb44cb6d770c1f42f3d4366cbefedd25dfd460085c",
+      "size": 28141,
+      "added": "2026-12-23",
+      "by": "Faithful Resource Pack",
+      "preview": "previews/deepslate_faithful_64x_december_2025_release.png"
+    },
+    {
+      "id": "cobweb_faithful_64x_december_2025_release",
+      "category": "cobweb",
+      "name": "Faithful 64x - December 2025 Release",
+      "sha256": "aa96fafe315c1a54fbfe9f51b165b98520b0a9c875ec87ae3476dfb54e53fe61",
+      "size": 2980,
+      "added": "2026-12-23",
+      "by": "Faithful Resource Pack",
+      "preview": "previews/cobweb_faithful_64x_december_2025_release.png"
+    },
+    {
+      "id": "obsidian_faithful_64x_december_2025_release",
+      "category": "obsidian",
+      "name": "Faithful 64x - December 2025 Release",
+      "sha256": "08ef2a2ec638a59cc6acd89d34c5a60dce20212bd27c5ea3c4c66adf95849fd7",
+      "size": 5017,
+      "added": "2026-12-23",
+      "by": "Faithful Resource Pack",
+      "preview": "previews/obsidian_faithful_64x_december_2025_release.png"
+    },
+    {
+      "id": "fire_faithful_64x_december_2025_release",
+      "category": "fire",
+      "name": "Faithful 64x - December 2025 Release",
+      "sha256": "261b892819faf14938c32dbaf28d30aa3173603bf43770695173a8746379e252",
+      "size": 114774,
+      "added": "2026-12-23",
+      "by": "Faithful Resource Pack",
+      "preview": "previews/fire_faithful_64x_december_2025_release.png"
+    },
+    {
+      "id": "glowstone_faithful_64x_december_2025_release",
+      "category": "glowstone",
+      "name": "Faithful 64x - December 2025 Release",
+      "sha256": "f62586d399388bd3931bbacfbcd4bdd828d9fd6386b96f92508ec9cdd89668c4",
+      "size": 3560,
+      "added": "2026-12-23",
+      "by": "Faithful Resource Pack",
+      "preview": "previews/glowstone_faithful_64x_december_2025_release.png"
+    },
+    {
+      "id": "anchor_faithful_64x_december_2025_release",
+      "category": "anchor",
+      "name": "Faithful 64x - December 2025 Release",
+      "sha256": "32d53b05d50c71fabc307db4f61bda4e7e4908c1fd59ed65bd0666b646470cc5",
+      "size": 143614,
+      "added": "2026-12-23",
+      "by": "Faithful Resource Pack",
+      "preview": "previews/anchor_faithful_64x_december_2025_release.png"
+    },
+    {
+      "id": "stone_faithful_64x_december_2025_release",
+      "category": "stone",
+      "name": "Faithful 64x - December 2025 Release",
+      "sha256": "71fce0d4aeb1f5eb177b5f185c213e8581f8338ee06b5ac5522f356758bf09e7",
+      "size": 3934,
+      "added": "2026-12-23",
+      "by": "Faithful Resource Pack",
+      "preview": "previews/stone_faithful_64x_december_2025_release.png"
+    },
+    {
+      "id": "tntcart_faithful_64x_december_2025_release",
+      "category": "tntcart",
+      "name": "Faithful 64x - December 2025 Release",
+      "sha256": "11b1d2faa01258839f49ec9439b513930091c109970fd6b41c545fbeaabf1d2a",
+      "size": 8677,
+      "added": "2026-12-23",
+      "by": "Faithful Resource Pack",
+      "preview": "previews/tntcart_faithful_64x_december_2025_release.png"
+    },
+    {
+      "id": "crystal_faithful_64x_december_2025_release",
+      "category": "crystal",
+      "name": "Faithful 64x - December 2025 Release",
+      "sha256": "a2be5d276965cdb4728314dc6eb53322119f5f2928e296654035abdec44b713b",
+      "size": 13760,
+      "added": "2026-12-23",
+      "by": "Faithful Resource Pack",
+      "preview": "previews/crystal_faithful_64x_december_2025_release.png"
+    },
+    {
+      "id": "armor_faithful_64x_december_2025_release",
+      "category": "armor",
+      "name": "Faithful 64x - December 2025 Release",
+      "sha256": "da0a54fcfec8ebf0015509726aa8d6df3faf1198b01a5f73cdc2f5d63cab6c72",
+      "size": 56956,
+      "added": "2026-12-23",
+      "by": "Faithful Resource Pack",
+      "preview": "previews/armor_faithful_64x_december_2025_release.png"
+    },
+    {
+      "id": "elytra_faithful_64x_december_2025_release",
+      "category": "elytra",
+      "name": "Faithful 64x - December 2025 Release",
+      "sha256": "68b02104675d5e54b0c029766b72ec8bf8e8ae9bbb210b369211b0830e992dd7",
+      "size": 5189,
+      "added": "2026-12-23",
+      "by": "Faithful Resource Pack",
+      "preview": "previews/elytra_faithful_64x_december_2025_release.png"
+    },
+    {
+      "id": "windcharge_faithful_64x_december_2025_release",
+      "category": "windcharge",
+      "name": "Faithful 64x - December 2025 Release",
+      "sha256": "7bf3459993c4f3169df82d754e19098b5d1ba689d5ef98203adea9ae3f3da180",
+      "size": 3532,
+      "added": "2026-12-23",
+      "by": "Faithful Resource Pack",
+      "preview": "previews/windcharge_faithful_64x_december_2025_release.png"
+    },
+    {
+      "id": "shield_faithful_64x_december_2025_release",
+      "category": "shield",
+      "name": "Faithful 64x - December 2025 Release",
+      "sha256": "6be2dd50a6bc4cd746198da3a2d27cca54479998e1b31d73e9258991a34fabb5",
+      "size": 83754,
+      "added": "2026-12-23",
+      "by": "Faithful Resource Pack",
+      "preview": "previews/shield_faithful_64x_december_2025_release.png"
+    },
+    {
+      "id": "trident_faithful_64x_december_2025_release",
+      "category": "trident",
+      "name": "Faithful 64x - December 2025 Release",
+      "sha256": "4084fcc555c6ae2f85ea945dc6a187af1776373c4d9745ecdae3eda0c3113169",
+      "size": 3703,
+      "added": "2026-12-23",
+      "by": "Faithful Resource Pack",
+      "preview": "previews/trident_faithful_64x_december_2025_release.png"
+    },
+    {
+      "id": "font_faithful_64x_december_2025_release",
+      "category": "font",
+      "name": "Faithful 64x - December 2025 Release",
+      "sha256": "bf45108ca1e44160abf011c8640c2365da2dcea51b8e8a989c7f5d5b5dd73ab7",
+      "size": 218062,
+      "added": "2026-12-23",
+      "by": "Faithful Resource Pack",
+      "preview": "previews/font_faithful_64x_december_2025_release.png"
+    },
+    {
+      "id": "inventory_faithful_64x_december_2025_release",
+      "category": "inventory",
+      "name": "Faithful 64x - December 2025 Release",
+      "sha256": "2e566130d9d5c098de74acc0fb26be7ff4a6da7224531a0b68eae90260433f52",
+      "size": 9812,
+      "added": "2026-12-23",
+      "by": "Faithful Resource Pack",
+      "preview": "previews/inventory_faithful_64x_december_2025_release.png"
+    },
+    {
+      "id": "crosshair_faithful_64x_december_2025_release",
+      "category": "crosshair",
+      "name": "Faithful 64x - December 2025 Release",
+      "sha256": "9c12b71ec3c56c9c3b8b4d25dc1023ae011e48c51529159868347b4dee6051c7",
+      "size": 2301,
+      "added": "2026-12-23",
+      "by": "Faithful Resource Pack",
+      "preview": "previews/crosshair_faithful_64x_december_2025_release.png"
+    },
+    {
+      "id": "hearts_faithful_64x_december_2025_release",
+      "category": "hearts",
+      "name": "Faithful 64x - December 2025 Release",
+      "sha256": "bb4f0d7486b7372d5be6012a83a1316001651d99c50e01b94e66a817cdd5020b",
+      "size": 30100,
+      "added": "2026-12-23",
+      "by": "Faithful Resource Pack",
+      "preview": "previews/hearts_faithful_64x_december_2025_release.png"
+    },
+    {
+      "id": "hotbar_faithful_64x_december_2025_release",
+      "category": "hotbar",
+      "name": "Faithful 64x - December 2025 Release",
+      "sha256": "48e37d42e3f9caec68c9b9296c0db52ce94fa2d9407cbe91b302e7ce903ab124",
+      "size": 36561,
+      "added": "2026-12-23",
+      "by": "Faithful Resource Pack",
+      "preview": "previews/hotbar_faithful_64x_december_2025_release.png"
+    },
+    {
+      "id": "axe_faithful_64x_december_2025_release",
+      "category": "axe",
+      "name": "Faithful 64x - December 2025 Release",
+      "sha256": "948af40979b95c82a92a63a05b0a550fd7dd884df41a0d75f783d33ef8f56d08",
+      "size": 7608,
+      "added": "2026-12-23",
+      "by": "Faithful Resource Pack",
+      "preview": "previews/axe_faithful_64x_december_2025_release.png"
+    },
+    {
+      "id": "pickaxe_faithful_64x_december_2025_release",
+      "category": "pickaxe",
+      "name": "Faithful 64x - December 2025 Release",
+      "sha256": "bb324f3e18c6a002c5facea5db23aa5a68645c00cc6a6f04b00b42b05acb372d",
+      "size": 7661,
+      "added": "2026-12-23",
+      "by": "Faithful Resource Pack",
+      "preview": "previews/pickaxe_faithful_64x_december_2025_release.png"
+    },
+    {
+      "id": "spear_faithful_64x_december_2025_release",
+      "category": "spear",
+      "name": "Faithful 64x - December 2025 Release",
+      "sha256": "4ceb49d10f5ad1ba01929a5466cc7dd2886dee1a64d483041c842d7648f105c2",
+      "size": 15787,
+      "added": "2026-12-23",
+      "by": "Faithful Resource Pack",
+      "preview": "previews/spear_faithful_64x_december_2025_release.png"
+    },
+    {
+      "id": "sword_faithful_64x_december_2025_release",
+      "category": "sword",
+      "name": "Faithful 64x - December 2025 Release",
+      "sha256": "13f8739a1412ad21a9bf5f7ceea4601e942c8169b834627c1c7d59ae86697417",
+      "size": 7868,
+      "added": "2026-12-23",
+      "by": "Faithful Resource Pack",
+      "preview": "previews/sword_faithful_64x_december_2025_release.png"
+    },
+    {
+      "id": "pearl_faithful_64x_december_2025_release",
+      "category": "pearl",
+      "name": "Faithful 64x - December 2025 Release",
+      "sha256": "10195146eb5475f9b3b97e59b6987b37c1a078d02d6a5535f6f13cbad29d666b",
+      "size": 3315,
+      "added": "2026-12-23",
+      "by": "Faithful Resource Pack",
+      "preview": "previews/pearl_faithful_64x_december_2025_release.png"
+    },
+    {
+      "id": "xpbottle_faithful_64x_december_2025_release",
+      "category": "xpbottle",
+      "name": "Faithful 64x - December 2025 Release",
+      "sha256": "0ae4184080585d22a2ea5b7771aede19b344904b8fdc966f7962bb188c704975",
+      "size": 3097,
+      "added": "2026-12-23",
+      "by": "Faithful Resource Pack",
+      "preview": "previews/xpbottle_faithful_64x_december_2025_release.png"
+    },
+    {
+      "id": "gap_faithful_64x_december_2025_release",
+      "category": "gap",
+      "name": "Faithful 64x - December 2025 Release",
+      "sha256": "5e71e27b2488e83d315f17bb4bd5c14e0770d042b56bd711e79bce0cb7a80ac1",
+      "size": 2882,
+      "added": "2026-12-23",
+      "by": "Faithful Resource Pack",
+      "preview": "previews/gap_faithful_64x_december_2025_release.png"
+    },
+    {
+      "id": "mace_faithful_64x_december_2025_release",
+      "category": "mace",
+      "name": "Faithful 64x - December 2025 Release",
+      "sha256": "5f4fa9836a4406c8115ee92b9989546bda80ebecdeccea5288c996a3fd867b86",
+      "size": 2782,
+      "added": "2026-12-23",
+      "by": "Faithful Resource Pack",
+      "preview": "previews/mace_faithful_64x_december_2025_release.png"
+    },
+    {
+      "id": "totem_faithful_64x_december_2025_release",
+      "category": "totem",
+      "name": "Faithful 64x - December 2025 Release",
+      "sha256": "d78622f644e79e65c25a99c09a03494fd89cfba5bb1aa6a0d6a802938ebb08bc",
+      "size": 2693,
+      "added": "2026-12-23",
+      "by": "Faithful Resource Pack",
+      "preview": "previews/totem_faithful_64x_december_2025_release.png"
+    },
+    {
+      "id": "shield_frostbite_16x",
+      "category": "shield",
+      "name": "Frostbite 16x",
+      "sha256": "3a689032db74b2c57ead2371a9686fb29829dd9f5a7f9783a0a0a266732a24db",
+      "size": 2753,
+      "added": "2026-12-23",
+      "by": "TheMantikormc",
+      "preview": "previews/shield_frostbite_16x.png"
+    },
+    {
+      "id": "deepslate_frostbite_16x",
+      "category": "deepslate",
+      "name": "Frostbite 16x",
+      "sha256": "ab70cbb658ae93b0820b8f721526908315e69efbc0894e12464f5c3b6a202f98",
+      "size": 2767,
+      "added": "2026-12-23",
+      "by": "TheMantikormc",
+      "preview": "previews/deepslate_frostbite_16x.png"
+    },
+    {
+      "id": "inventory_frostbite_16x",
+      "category": "inventory",
+      "name": "Frostbite 16x",
+      "sha256": "1618ffe629e50bbfd8d43841a2e063bdb73c16bccf378c2278e3d92b65bbcc32",
+      "size": 4017,
+      "added": "2026-12-23",
+      "by": "TheMantikormc",
+      "preview": "previews/inventory_frostbite_16x.png"
+    },
+    {
+      "id": "hearts_frostbite_16x",
+      "category": "hearts",
+      "name": "Frostbite 16x",
+      "sha256": "bb7100e48b733d6eebd90d2df4b0948e80e13f3cd34863a5b3dd5edc0f52e474",
+      "size": 21350,
+      "added": "2026-12-23",
+      "by": "TheMantikormc",
+      "preview": "previews/hearts_frostbite_16x.png"
+    },
+    {
+      "id": "crosshair_frostbite_16x",
+      "category": "crosshair",
+      "name": "Frostbite 16x",
+      "sha256": "8930015a36c5f0b0b3900ac8f75956cfcf5ee078028dfecfac24a54aa7d389e6",
+      "size": 720,
+      "added": "2026-12-23",
+      "by": "TheMantikormc",
+      "preview": "previews/crosshair_frostbite_16x.png"
+    },
+    {
+      "id": "hotbar_frostbite_16x",
+      "category": "hotbar",
+      "name": "Frostbite 16x",
+      "sha256": "b4e3d6e2ac15c3fbf54438099eb86e7396431cad2e5612fd3d3360507b74b70a",
+      "size": 2547,
+      "added": "2026-12-23",
+      "by": "TheMantikormc",
+      "preview": "previews/hotbar_frostbite_16x.png"
+    },
+    {
+      "id": "armor_frostbite_16x",
+      "category": "armor",
+      "name": "Frostbite 16x",
+      "sha256": "9174e81a18d3b9a26db419cc316151cdb07f5a12a676aee3990089b18c2fbabe",
+      "size": 23595,
+      "added": "2026-12-23",
+      "by": "TheMantikormc",
+      "preview": "previews/armor_frostbite_16x.png"
+    },
+    {
+      "id": "axe_frostbite_16x",
+      "category": "axe",
+      "name": "Frostbite 16x",
+      "sha256": "4062e8f4ed9fd04b969420aaeeed6c95d5abf6186372662d94f8fe0ed3fcbe32",
+      "size": 3767,
+      "added": "2026-12-23",
+      "by": "TheMantikormc",
+      "preview": "previews/axe_frostbite_16x.png"
+    },
+    {
+      "id": "pickaxe_frostbite_16x",
+      "category": "pickaxe",
+      "name": "Frostbite 16x",
+      "sha256": "0f7f1b18bd70d7f71e3496eca88ad9aab15eed4f242213a6ca6490184b2fb7a8",
+      "size": 3809,
+      "added": "2026-12-23",
+      "by": "TheMantikormc",
+      "preview": "previews/pickaxe_frostbite_16x.png"
+    },
+    {
+      "id": "gap_frostbite_16x",
+      "category": "gap",
+      "name": "Frostbite 16x",
+      "sha256": "3dfc715efefc95ab772877f78075e1ca063d3427fe12b252f4c2cc860aa739d8",
+      "size": 810,
+      "added": "2026-12-23",
+      "by": "TheMantikormc",
+      "preview": "previews/gap_frostbite_16x.png"
+    },
+    {
+      "id": "sword_frostbite_16x",
+      "category": "sword",
+      "name": "Frostbite 16x",
+      "sha256": "03b44b1f569b5daf9c1e693b19e2a80ea8fc2a3c8b96cfbec98f2fab3d7b45c5",
+      "size": 3724,
+      "added": "2026-12-23",
+      "by": "TheMantikormc",
+      "preview": "previews/sword_frostbite_16x.png"
+    },
+    {
+      "id": "pearl_frostbite_16x",
+      "category": "pearl",
+      "name": "Frostbite 16x",
+      "sha256": "062429a82d92309c0d231db4a8efa1c4143a1e9c60c04197f3720147a9488cdd",
+      "size": 795,
+      "added": "2026-12-23",
+      "by": "TheMantikormc",
+      "preview": "previews/pearl_frostbite_16x.png"
+    },
+    {
+      "id": "totem_frostbite_16x",
+      "category": "totem",
+      "name": "Frostbite 16x",
+      "sha256": "a872852cd11562fe2e01bb6c156b6b2bd1b0309e4911e8bf53ca4ef3aa703347",
+      "size": 827,
+      "added": "2026-12-23",
+      "by": "TheMantikormc",
+      "preview": "previews/totem_frostbite_16x.png"
+    },
+    {
+      "id": "sky_frostbite_16x",
+      "category": "sky",
+      "name": "Frostbite 16x",
+      "sha256": "3bb566adfa9757eac2497cf672e72892ba734f8e6470235354d6bf8988a06ffe",
+      "size": 38776353,
+      "added": "2026-12-23",
+      "by": "TheMantikormc",
+      "preview": "previews/sky_frostbite_16x.png"
+    },
+    {
+      "id": "deepslate_geo_v1_95_0",
+      "category": "deepslate",
+      "name": "GEO - v1.95.0",
+      "sha256": "f03a319a0d6c083380a7b963bbb593f7ce2cb9c8e6992f70a914b4e1415fd454",
+      "size": 63449,
+      "added": "2026-12-23",
+      "preview": "previews/deepslate_geo_v1_95_0.png"
+    },
+    {
+      "id": "fire_jairomy_pack",
+      "category": "fire",
+      "name": "jairomy-pack",
+      "sha256": "f12b8af5ae885bf6748b3a69cbbf7c5a58fccac72d9bd4191d4ecc730bedcd5f",
+      "size": 8643,
+      "added": "2026-12-23",
+      "by": "Jairomy",
+      "preview": "previews/fire_jairomy_pack.png"
+    },
+    {
+      "id": "cobweb_jairomy_pack",
+      "category": "cobweb",
+      "name": "jairomy-pack",
+      "sha256": "275f0b2d3f5ba341102545f22d6de11157f759ab91473a77d20428b14cc841bc",
+      "size": 853,
+      "added": "2026-12-23",
+      "by": "Jairomy",
+      "preview": "previews/cobweb_jairomy_pack.png"
+    },
+    {
+      "id": "trident_jairomy_pack",
+      "category": "trident",
+      "name": "jairomy-pack",
+      "sha256": "92e9611f26b8eea9f13fd5a81604791bc7e12d95ce327d2c20fbf1a0550bc329",
+      "size": 541,
+      "added": "2026-12-23",
+      "by": "Jairomy",
+      "preview": "previews/trident_jairomy_pack.png"
+    },
+    {
+      "id": "tntcart_jairomy_pack",
+      "category": "tntcart",
+      "name": "jairomy-pack",
+      "sha256": "a8fec5798fd6dbcec19f3ec696a78fb04dd69d9d2abb8993022b91bb4b5d3fac",
+      "size": 691,
+      "added": "2026-12-23",
+      "by": "Jairomy",
+      "preview": "previews/tntcart_jairomy_pack.png"
+    },
+    {
+      "id": "armor_jairomy_pack",
+      "category": "armor",
+      "name": "jairomy-pack",
+      "sha256": "f8876af7bf8051dbaba4dfa37f0f122a20f3a1aff5187f4540c1be6f86a69e03",
+      "size": 11926,
+      "added": "2026-12-23",
+      "by": "Jairomy",
+      "preview": "previews/armor_jairomy_pack.png"
+    },
+    {
+      "id": "pickaxe_jairomy_pack",
+      "category": "pickaxe",
+      "name": "jairomy-pack",
+      "sha256": "6390b4c531285836ae5a6b6c861864d3cc47a8c2daae1b31b8d98c7203ea36c6",
+      "size": 1045,
+      "added": "2026-12-23",
+      "by": "Jairomy",
+      "preview": "previews/pickaxe_jairomy_pack.png"
+    },
+    {
+      "id": "sword_jairomy_pack",
+      "category": "sword",
+      "name": "jairomy-pack",
+      "sha256": "fd2fedc270eace2b9e65764383efc0ff66be02a1becbd0863764b89c05dbcc8b",
+      "size": 1167,
+      "added": "2026-12-23",
+      "by": "Jairomy",
+      "preview": "previews/sword_jairomy_pack.png"
+    },
+    {
+      "id": "axe_jairomy_pack",
+      "category": "axe",
+      "name": "jairomy-pack",
+      "sha256": "9e80a634abe75b921d9d07453487ab754511950cd56f040ae5a741067a0d16e6",
+      "size": 1013,
+      "added": "2026-12-23",
+      "by": "Jairomy",
+      "preview": "previews/axe_jairomy_pack.png"
+    },
+    {
+      "id": "spear_jairomy_pack",
+      "category": "spear",
+      "name": "jairomy-pack",
+      "sha256": "b756f944e8bdc860ed29c07758aefe03396c513857d0480fcd7dd6b7608cb5c0",
+      "size": 1000,
+      "added": "2026-12-23",
+      "by": "Jairomy",
+      "preview": "previews/spear_jairomy_pack.png"
+    },
+    {
+      "id": "pearl_jairomy_pack",
+      "category": "pearl",
+      "name": "jairomy-pack",
+      "sha256": "5a0514e226594c4472ef9f093e46789fa4abe88c626a2dbf524ebaa9c30f1d0d",
+      "size": 1177,
+      "added": "2026-12-23",
+      "by": "Jairomy",
+      "preview": "previews/pearl_jairomy_pack.png"
+    },
+    {
+      "id": "mace_jairomy_pack",
+      "category": "mace",
+      "name": "jairomy-pack",
+      "sha256": "2509ef505403ae67b5ad886870b545d0262fd73aaa06e9989d36b7279e285232",
+      "size": 582,
+      "added": "2026-12-23",
+      "by": "Jairomy",
+      "preview": "previews/mace_jairomy_pack.png"
+    },
+    {
+      "id": "gap_jairomy_pack",
+      "category": "gap",
+      "name": "jairomy-pack",
+      "sha256": "3db0307d909787665c21ed73a27eabf90fc74ab6eaeafc5ee3fd4d0b38e24f60",
+      "size": 745,
+      "added": "2026-12-23",
+      "by": "Jairomy",
+      "preview": "previews/gap_jairomy_pack.png"
+    },
+    {
+      "id": "xpbottle_jairomy_pack",
+      "category": "xpbottle",
+      "name": "jairomy-pack",
+      "sha256": "e8f9a9f193795224cc9d5ce3c57904f8540d1179c0eb18a7b0dcedd9f82ef8ac",
+      "size": 614,
+      "added": "2026-12-23",
+      "by": "Jairomy",
+      "preview": "previews/xpbottle_jairomy_pack.png"
+    },
+    {
+      "id": "totem_jairomy_pack",
+      "category": "totem",
+      "name": "jairomy-pack",
+      "sha256": "3e701c7b47a1b61c99431a6c3e01f5fac6db1206e620dcdf9ee89c10dd2b05cf",
+      "size": 577829,
+      "added": "2026-12-23",
+      "by": "Jairomy",
+      "preview": "previews/totem_jairomy_pack.png"
+    },
+    {
+      "id": "inventory_jairomy_pack",
+      "category": "inventory",
+      "name": "jairomy-pack",
+      "sha256": "310d0713f8ac20b3cec7aaec36b18577b9f7d81a1a9ae4b7ce31be2ae8ef1db0",
+      "size": 3274,
+      "added": "2026-12-23",
+      "by": "Jairomy",
+      "preview": "previews/inventory_jairomy_pack.png"
+    },
+    {
+      "id": "hotbar_jairomy_pack",
+      "category": "hotbar",
+      "name": "jairomy-pack",
+      "sha256": "7f51a6f988f145baa254300b4f2144439efc2838497c3d651e1db5389a52b41c",
+      "size": 1524,
+      "added": "2026-12-23",
+      "by": "Jairomy",
+      "preview": "previews/hotbar_jairomy_pack.png"
+    },
+    {
+      "id": "hearts_jairomy_pack",
+      "category": "hearts",
+      "name": "jairomy-pack",
+      "sha256": "493bae61e4609ce10297805a57cf8e5f45f30bfaee03b2e9d023541255d5a750",
+      "size": 15280,
+      "added": "2026-12-23",
+      "by": "Jairomy",
+      "preview": "previews/hearts_jairomy_pack.png"
+    },
+    {
+      "id": "crosshair_jairomy_pack",
+      "category": "crosshair",
+      "name": "jairomy-pack",
+      "sha256": "1600b01a16699c370c2d430d0ef7ce352c8244c4d1a55b2e7fe50f9df87ad704",
+      "size": 678,
+      "added": "2026-12-23",
+      "by": "Jairomy",
+      "preview": "previews/crosshair_jairomy_pack.png"
+    },
+    {
+      "id": "shield_jairomy_pack",
+      "category": "shield",
+      "name": "jairomy-pack",
+      "sha256": "6813b269a2e4fcdccfb26a7ed71fd5b4675ea10ad0c37d849d39c5b712b3231b",
+      "size": 3295,
+      "added": "2026-12-23",
+      "by": "Jairomy",
+      "preview": "previews/shield_jairomy_pack.png"
+    },
+    {
+      "id": "sky_jairomy_pack",
+      "category": "sky",
+      "name": "jairomy-pack",
+      "sha256": "613cb8a254cd72d0b37f3d8800505baeaf5ab592426d80b7f863a23ca2758ec4",
+      "size": 25390243,
+      "added": "2026-12-23",
+      "by": "Jairomy",
+      "preview": "previews/sky_jairomy_pack.png"
+    },
+    {
+      "id": "anchor_japaneseblack",
+      "category": "anchor",
+      "name": "japaneseblack",
+      "sha256": "6a65e0fc22fd0575ec4390317b7d8fd0f2534b6d079781fee004caa8d8e9a869",
+      "size": 26993,
+      "added": "2026-12-23",
+      "by": "Ale_kxd / Fancy Packs",
+      "preview": "previews/anchor_japaneseblack.png"
+    },
+    {
+      "id": "obsidian_japaneseblack",
+      "category": "obsidian",
+      "name": "japaneseblack",
+      "sha256": "7fc031370ce1c3420fc516710dcd485d6462c3c400f2384075caed095aee5452",
+      "size": 4417,
+      "added": "2026-12-23",
+      "by": "Ale_kxd / Fancy Packs",
+      "preview": "previews/obsidian_japaneseblack.png"
+    },
+    {
+      "id": "fire_japaneseblack",
+      "category": "fire",
+      "name": "japaneseblack",
+      "sha256": "afed11e541635153e63e0006cf97ca01519ba1b9ece6dce332e7dd14f106e71e",
+      "size": 9943,
+      "added": "2026-12-23",
+      "by": "Ale_kxd / Fancy Packs",
+      "preview": "previews/fire_japaneseblack.png"
+    },
+    {
+      "id": "crystal_japaneseblack",
+      "category": "crystal",
+      "name": "japaneseblack",
+      "sha256": "4f4da71a95bf19c4710423dad150e19b637f83e19d5413efa9e662bcf3badc65",
+      "size": 4680,
+      "added": "2026-12-23",
+      "by": "Ale_kxd / Fancy Packs",
+      "preview": "previews/crystal_japaneseblack.png"
+    },
+    {
+      "id": "pickaxe_japaneseblack",
+      "category": "pickaxe",
+      "name": "japaneseblack",
+      "sha256": "61fdf437faaf9ce935bc6f0b9764a334afb110fb8cf9f199cd7c624446d26be6",
+      "size": 991,
+      "added": "2026-12-23",
+      "by": "Ale_kxd / Fancy Packs",
+      "preview": "previews/pickaxe_japaneseblack.png"
+    },
+    {
+      "id": "armor_japaneseblack",
+      "category": "armor",
+      "name": "japaneseblack",
+      "sha256": "589907a8b4c9565578c53c3cc3dfc44f31e22b1b21a01f1565a92d68c3d9376a",
+      "size": 5826,
+      "added": "2026-12-23",
+      "by": "Ale_kxd / Fancy Packs",
+      "preview": "previews/armor_japaneseblack.png"
+    },
+    {
+      "id": "sword_japaneseblack",
+      "category": "sword",
+      "name": "japaneseblack",
+      "sha256": "2082ff3e9942a03bf06d264d41f7a4d9eed418d0078cc0cfa9c5b622affe8e42",
+      "size": 3673,
+      "added": "2026-12-23",
+      "by": "Ale_kxd / Fancy Packs",
+      "preview": "previews/sword_japaneseblack.png"
+    },
+    {
+      "id": "mace_japaneseblack",
+      "category": "mace",
+      "name": "japaneseblack",
+      "sha256": "5d885dbaf676d4b392b7619f3572b8906ca31534a909a7817ae5ba7e7d0bb3ab",
+      "size": 579,
+      "added": "2026-12-23",
+      "by": "Ale_kxd / Fancy Packs",
+      "preview": "previews/mace_japaneseblack.png"
+    },
+    {
+      "id": "gap_japaneseblack",
+      "category": "gap",
+      "name": "japaneseblack",
+      "sha256": "d9c80bb8f7efbde8586bbb9653f43231907f3dda4561050c60549006361a50ae",
+      "size": 702,
+      "added": "2026-12-23",
+      "by": "Ale_kxd / Fancy Packs",
+      "preview": "previews/gap_japaneseblack.png"
+    },
+    {
+      "id": "totem_japaneseblack",
+      "category": "totem",
+      "name": "japaneseblack",
+      "sha256": "5a8fe252480f00b80022ac5bdc939f3833dc62821fe3d677a2ebe11f83e8dd60",
+      "size": 1193,
+      "added": "2026-12-23",
+      "by": "Ale_kxd / Fancy Packs",
+      "preview": "previews/totem_japaneseblack.png"
+    },
+    {
+      "id": "inventory_japaneseblack",
+      "category": "inventory",
+      "name": "japaneseblack",
+      "sha256": "c9f2f7273eb48f5cf06660ab4170d9c1d537e6fd84c02b26e8cae09f9cdabff0",
+      "size": 21038,
+      "added": "2026-12-23",
+      "by": "Ale_kxd / Fancy Packs",
+      "preview": "previews/inventory_japaneseblack.png"
+    },
+    {
+      "id": "elytra_japaneseblack",
+      "category": "elytra",
+      "name": "japaneseblack",
+      "sha256": "6274bee5483677e90a811d3723263cd97fb17b39d3e0775aed951f6dd8e96dbd",
+      "size": 3789,
+      "added": "2026-12-23",
+      "by": "Ale_kxd / Fancy Packs",
+      "preview": "previews/elytra_japaneseblack.png"
+    },
+    {
+      "id": "shield_japaneseblack",
+      "category": "shield",
+      "name": "japaneseblack",
+      "sha256": "e03e8d9e522ab2dab6335929a8d01e82fb5871ca60e0ffd1122a8d02c41913ec",
+      "size": 57365,
+      "added": "2026-12-23",
+      "by": "Ale_kxd / Fancy Packs",
+      "preview": "previews/shield_japaneseblack.png"
+    },
+    {
+      "id": "sky_japaneseblack",
+      "category": "sky",
+      "name": "japaneseblack",
+      "sha256": "3d741e5bf86d2806c74fca82df70f656ae56341fdd71cd6ca7fa2e5fbc7c38d8",
+      "size": 1601040,
+      "added": "2026-12-23",
+      "by": "Ale_kxd / Fancy Packs",
+      "preview": "previews/sky_japaneseblack.png"
+    },
+    {
+      "id": "fire_low_fire",
+      "category": "fire",
+      "name": "Low Fire",
+      "sha256": "bec739427309dee0e9734d5310bbd0b29813feb401cda2dd170f84f33d2c7c0f",
+      "size": 36422,
+      "added": "2026-12-23",
+      "by": "Oculie",
+      "preview": "previews/fire_low_fire.png"
+    },
+    {
+      "id": "shield_low_shield",
+      "category": "shield",
+      "name": "Low Shield",
+      "sha256": "e54731d1e1afce0a0924865d5687314f1c2905737483b1f960f2b6808578aa97",
+      "size": 1040,
+      "added": "2026-12-23",
+      "by": "Oculie",
+      "preview": "previews/shield_low_shield.png"
+    },
+    {
+      "id": "fire_lower_fire",
+      "category": "fire",
+      "name": "Lower Fire",
+      "sha256": "40ea7b4e84cb4832de23cc8a83876a4739d4c2f7c6143361d1979f37b5cb245f",
+      "size": 52286,
+      "added": "2026-12-23",
+      "by": "dihogen",
+      "preview": "previews/fire_lower_fire.png"
+    },
+    {
+      "id": "deepslate_neon_violett_erze_1_21_11",
+      "category": "deepslate",
+      "name": "Neon Violett Erze 1.21.11",
+      "sha256": "e73fce5583fdb9ba608efc9b5617b3cb710504918aa7820a19f33eb345f48f78",
+      "size": 4978,
+      "added": "2026-12-23",
+      "preview": "previews/deepslate_neon_violett_erze_1_21_11.png"
+    },
+    {
+      "id": "deepslate_neon_violett_erze_1_21_11_3",
+      "category": "deepslate",
+      "name": "Neon Violett Erze 1.21.11 3",
+      "sha256": "934ad730f59fe48a7f8aea34678fc4a4c46a190768f84bf105f0b5893ed89226",
+      "size": 2331,
+      "added": "2026-12-23",
+      "preview": "previews/deepslate_neon_violett_erze_1_21_11_3.png"
+    },
+    {
+      "id": "cobweb_nyki0r_pink_pack",
+      "category": "cobweb",
+      "name": "Nyki0r Pink Pack",
+      "sha256": "cedaa409152194627b3b4d0bb5bbf140aea70565db469fdbec5b569ca641da6b",
+      "size": 509,
+      "added": "2026-12-23",
+      "by": "Nyki0r",
+      "preview": "previews/cobweb_nyki0r_pink_pack.png"
+    },
+    {
+      "id": "fire_nyki0r_pink_pack",
+      "category": "fire",
+      "name": "Nyki0r Pink Pack",
+      "sha256": "65c6cfb884d5841801a15bff2db58cc7baac310998ffa95cec065613ca70f038",
+      "size": 1665,
+      "added": "2026-12-23",
+      "by": "Nyki0r",
+      "preview": "previews/fire_nyki0r_pink_pack.png"
+    },
+    {
+      "id": "glowstone_nyki0r_pink_pack",
+      "category": "glowstone",
+      "name": "Nyki0r Pink Pack",
+      "sha256": "78ef77741493cb3245521ebdf441b959124c4508b22f6be52c51a7dd8bd0dfa8",
+      "size": 825,
+      "added": "2026-12-23",
+      "by": "Nyki0r",
+      "preview": "previews/glowstone_nyki0r_pink_pack.png"
+    },
+    {
+      "id": "obsidian_nyki0r_pink_pack",
+      "category": "obsidian",
+      "name": "Nyki0r Pink Pack",
+      "sha256": "55750ff307a33e96bc6155f8c0a37fe445d48d4cee57f45b2342b3ac7cd29b6b",
+      "size": 705,
+      "added": "2026-12-23",
+      "by": "Nyki0r",
+      "preview": "previews/obsidian_nyki0r_pink_pack.png"
+    },
+    {
+      "id": "anchor_nyki0r_pink_pack",
+      "category": "anchor",
+      "name": "Nyki0r Pink Pack",
+      "sha256": "b9024c3c9890d350eb64f9e37ab8cc06e4b8d696dfcb69579c48b161c9349842",
+      "size": 10512,
+      "added": "2026-12-23",
+      "by": "Nyki0r",
+      "preview": "previews/anchor_nyki0r_pink_pack.png"
+    },
+    {
+      "id": "stone_nyki0r_pink_pack",
+      "category": "stone",
+      "name": "Nyki0r Pink Pack",
+      "sha256": "8828933b8a6f5202eb2a6ef9c48564908bfacc378e01785fb107043484c9fd43",
+      "size": 1607,
+      "added": "2026-12-23",
+      "by": "Nyki0r",
+      "preview": "previews/stone_nyki0r_pink_pack.png"
+    },
+    {
+      "id": "crystal_nyki0r_pink_pack",
+      "category": "crystal",
+      "name": "Nyki0r Pink Pack",
+      "sha256": "4041027a6fc4d43a4e0776d8b715116e9ea0a7f0e1c9ebbad7be2cf4c9b1823a",
+      "size": 3225,
+      "added": "2026-12-23",
+      "by": "Nyki0r",
+      "preview": "previews/crystal_nyki0r_pink_pack.png"
+    },
+    {
+      "id": "shield_nyki0r_pink_pack",
+      "category": "shield",
+      "name": "Nyki0r Pink Pack",
+      "sha256": "fcd8450204d2c7c146c0c18e0f1f01ece4ec4f8c3db66f6f0f327b7240f89af3",
+      "size": 1012,
+      "added": "2026-12-23",
+      "by": "Nyki0r",
+      "preview": "previews/shield_nyki0r_pink_pack.png"
+    },
+    {
+      "id": "crosshair_nyki0r_pink_pack",
+      "category": "crosshair",
+      "name": "Nyki0r Pink Pack",
+      "sha256": "308ed7178c7e4996ee508e797f66c6e46eaf24d98de70f04658a095aa6eb33b1",
+      "size": 696,
+      "added": "2026-12-23",
+      "by": "Nyki0r",
+      "preview": "previews/crosshair_nyki0r_pink_pack.png"
+    },
+    {
+      "id": "sword_nyki0r_pink_pack",
+      "category": "sword",
+      "name": "Nyki0r Pink Pack",
+      "sha256": "b532b5804dcf874a6f1a6024542a8167627af4fe0073ee9266459e5e48b41c49",
+      "size": 3067,
+      "added": "2026-12-23",
+      "by": "Nyki0r",
+      "preview": "previews/sword_nyki0r_pink_pack.png"
+    },
+    {
+      "id": "pearl_nyki0r_pink_pack",
+      "category": "pearl",
+      "name": "Nyki0r Pink Pack",
+      "sha256": "02cbba41e76ee94cf0fb9f85f969f447bd99f9007c4011fea394727d74f96cda",
+      "size": 1030,
+      "added": "2026-12-23",
+      "by": "Nyki0r",
+      "preview": "previews/pearl_nyki0r_pink_pack.png"
+    },
+    {
+      "id": "totem_nyki0r_pink_pack",
+      "category": "totem",
+      "name": "Nyki0r Pink Pack",
+      "sha256": "672b2b751e18287aa7d5de35de035a06a92e68df3bc78dd4ab350839105db236",
+      "size": 1116,
+      "added": "2026-12-23",
+      "by": "Nyki0r",
+      "preview": "previews/totem_nyki0r_pink_pack.png"
+    },
+    {
+      "id": "elytra_piggo_16x",
+      "category": "elytra",
+      "name": "piggo-16x",
+      "sha256": "c982f8ede6b1fdd19e3d4ac48757ad70acb95128490286cb4dfd94c3468f7d61",
+      "size": 1174,
+      "added": "2026-12-23",
+      "by": "PiggoMC",
+      "preview": "previews/elytra_piggo_16x.png"
+    },
+    {
+      "id": "sword_piggo_16x",
+      "category": "sword",
+      "name": "piggo-16x",
+      "sha256": "77e5ea62796058d40b56cd33d21e2300a243e25540961949f59a5d4094268ca8",
+      "size": 3313,
+      "added": "2026-12-23",
+      "by": "PiggoMC",
+      "preview": "previews/sword_piggo_16x.png"
+    },
+    {
+      "id": "pearl_piggo_16x",
+      "category": "pearl",
+      "name": "piggo-16x",
+      "sha256": "84d52d32f001672ca7776ec71c51cb8f25aee034d0e6edcb1c2b7291bc750e87",
+      "size": 1030,
+      "added": "2026-12-23",
+      "by": "PiggoMC",
+      "preview": "previews/pearl_piggo_16x.png"
+    },
+    {
+      "id": "axe_piggo_16x",
+      "category": "axe",
+      "name": "piggo-16x",
+      "sha256": "2a06ac8206a3136364b8ecfa308bfb388ece529151019f47abc91a22a4eaec93",
+      "size": 10798,
+      "added": "2026-12-23",
+      "by": "PiggoMC",
+      "preview": "previews/axe_piggo_16x.png"
+    },
+    {
+      "id": "pickaxe_piggo_16x",
+      "category": "pickaxe",
+      "name": "piggo-16x",
+      "sha256": "fb5a41228ff60cf9a859b655bfdd657c3b8a3083f0c0e4b4a7de57832e845519",
+      "size": 10946,
+      "added": "2026-12-23",
+      "by": "PiggoMC",
+      "preview": "previews/pickaxe_piggo_16x.png"
+    },
+    {
+      "id": "gap_piggo_16x",
+      "category": "gap",
+      "name": "piggo-16x",
+      "sha256": "60b1775de810963c5f7e119c0ca4195ed3b480de1a912a93da9810ea0629b308",
+      "size": 655,
+      "added": "2026-12-23",
+      "by": "PiggoMC",
+      "preview": "previews/gap_piggo_16x.png"
+    },
+    {
+      "id": "mace_piggo_16x",
+      "category": "mace",
+      "name": "piggo-16x",
+      "sha256": "5d0ce128ee3e07609cfdd721fd4eea95321783bdfdc4b697045e4076eed1f37f",
+      "size": 1586,
+      "added": "2026-12-23",
+      "by": "PiggoMC",
+      "preview": "previews/mace_piggo_16x.png"
+    },
+    {
+      "id": "crystal_piggo_16x",
+      "category": "crystal",
+      "name": "piggo-16x",
+      "sha256": "2d65d7c377e45968c0cf77d6f2561d3588bc59980e8a5357e50c0072f6482a09",
+      "size": 12056,
+      "added": "2026-12-23",
+      "by": "PiggoMC",
+      "preview": "previews/crystal_piggo_16x.png"
+    },
+    {
+      "id": "anchor_piggo_16x",
+      "category": "anchor",
+      "name": "piggo-16x",
+      "sha256": "c0ee83f2d88ee10af0ec4d01bb0415b46dfc126d5183bbbb2d89e3736dd90e68",
+      "size": 8806,
+      "added": "2026-12-23",
+      "by": "PiggoMC",
+      "preview": "previews/anchor_piggo_16x.png"
+    },
+    {
+      "id": "obsidian_piggo_16x",
+      "category": "obsidian",
+      "name": "piggo-16x",
+      "sha256": "b24f9f25b9977ca0350fcf6b25bf6d977e6f2d6b3b8d6c333c96854a16e1ae45",
+      "size": 722,
+      "added": "2026-12-23",
+      "by": "PiggoMC",
+      "preview": "previews/obsidian_piggo_16x.png"
+    },
+    {
+      "id": "inventory_piggo_16x",
+      "category": "inventory",
+      "name": "piggo-16x",
+      "sha256": "08093e04a6d21b7ef8fa568b122cbda88145d8a37b4c3fa87ce86c746980af4f",
+      "size": 1741,
+      "added": "2026-12-23",
+      "by": "PiggoMC",
+      "preview": "previews/inventory_piggo_16x.png"
+    },
+    {
+      "id": "armor_piggo_16x",
+      "category": "armor",
+      "name": "piggo-16x",
+      "sha256": "12d16169e2ae5a58595d3890bf6ba290422771c1f92696ea1d95b93b49acff34",
+      "size": 8540,
+      "added": "2026-12-23",
+      "by": "PiggoMC",
+      "preview": "previews/armor_piggo_16x.png"
+    },
+    {
+      "id": "hotbar_piggo_16x",
+      "category": "hotbar",
+      "name": "piggo-16x",
+      "sha256": "ff0d0c3daefccc8a9971724c0c6d8341748fcd358ecbea9e12bd4136b305e0b2",
+      "size": 4740,
+      "added": "2026-12-23",
+      "by": "PiggoMC",
+      "preview": "previews/hotbar_piggo_16x.png"
+    },
+    {
+      "id": "hearts_piggo_16x",
+      "category": "hearts",
+      "name": "piggo-16x",
+      "sha256": "7679733b00dbe9874fc2bd5143f83ea5a825ccd513f1cf334025e0c3eeb86d78",
+      "size": 20616,
+      "added": "2026-12-23",
+      "by": "PiggoMC",
+      "preview": "previews/hearts_piggo_16x.png"
+    },
+    {
+      "id": "deepslate_scroutopia_v2_3",
+      "category": "deepslate",
+      "name": "Scroutopia v2.3",
+      "sha256": "4dacb043602b6cb1f534b8ab3be7ccc70aaf0053f382bf2f499db345b90889ce",
+      "size": 8548,
+      "added": "2026-12-23",
+      "by": "Scroutop",
+      "preview": "previews/deepslate_scroutopia_v2_3.png"
+    },
+    {
+      "id": "fire_scroutopia_v2_3",
+      "category": "fire",
+      "name": "Scroutopia v2.3",
+      "sha256": "c28a547291cf46e42da9716bd02c0ef63289ab5f11ea6e3016a21d360a899a8d",
+      "size": 1837,
+      "added": "2026-12-23",
+      "by": "Scroutop",
+      "preview": "previews/fire_scroutopia_v2_3.png"
+    },
+    {
+      "id": "obsidian_scroutopia_v2_3",
+      "category": "obsidian",
+      "name": "Scroutopia v2.3",
+      "sha256": "4cdb11a8b0376a6ea2d970e25b7e016ae250ed1dc79990c74dc98c528cd1b682",
+      "size": 819,
+      "added": "2026-12-23",
+      "by": "Scroutop",
+      "preview": "previews/obsidian_scroutopia_v2_3.png"
+    },
+    {
+      "id": "stone_scroutopia_v2_3",
+      "category": "stone",
+      "name": "Scroutopia v2.3",
+      "sha256": "8b2c54ece4e3a4b5fd83ec33420c8fe3fcc4b59925a0f121fd5f5cf677fe6968",
+      "size": 728,
+      "added": "2026-12-23",
+      "by": "Scroutop",
+      "preview": "previews/stone_scroutopia_v2_3.png"
+    },
+    {
+      "id": "crystal_scroutopia_v2_3",
+      "category": "crystal",
+      "name": "Scroutopia v2.3",
+      "sha256": "916fdf977b657a94f6c615b7e2f5d67e7021581a18c9d4c4686dbdbad3f2502e",
+      "size": 4539,
+      "added": "2026-12-23",
+      "by": "Scroutop",
+      "preview": "previews/crystal_scroutopia_v2_3.png"
+    },
+    {
+      "id": "shield_scroutopia_v2_3",
+      "category": "shield",
+      "name": "Scroutopia v2.3",
+      "sha256": "82594635c6e0f6bbdd87f8ec09122ca92448498e21d28b6a8135560a24048eb9",
+      "size": 2424,
+      "added": "2026-12-23",
+      "by": "Scroutop",
+      "preview": "previews/shield_scroutopia_v2_3.png"
+    },
+    {
+      "id": "crosshair_scroutopia_v2_3",
+      "category": "crosshair",
+      "name": "Scroutopia v2.3",
+      "sha256": "a405c289d1f6a5f4f5795bbefe89ed8593dd674456701489cf3dc895381fedc2",
+      "size": 684,
+      "added": "2026-12-23",
+      "by": "Scroutop",
+      "preview": "previews/crosshair_scroutopia_v2_3.png"
+    },
+    {
+      "id": "hearts_scroutopia_v2_3",
+      "category": "hearts",
+      "name": "Scroutopia v2.3",
+      "sha256": "0bee17dc0ee24f38f55f4abc05fac2f4ed9dadf8671ba391845f07a2a2994461",
+      "size": 6114,
+      "added": "2026-12-23",
+      "by": "Scroutop",
+      "preview": "previews/hearts_scroutopia_v2_3.png"
+    },
+    {
+      "id": "hotbar_scroutopia_v2_3",
+      "category": "hotbar",
+      "name": "Scroutopia v2.3",
+      "sha256": "274147126b623be5d8c78e2e57a7bc18a851cdba67af3abace09f4cd679c6d14",
+      "size": 2249,
+      "added": "2026-12-23",
+      "by": "Scroutop",
+      "preview": "previews/hotbar_scroutopia_v2_3.png"
+    },
+    {
+      "id": "axe_scroutopia_v2_3",
+      "category": "axe",
+      "name": "Scroutopia v2.3",
+      "sha256": "e94feb3e81068c32906ab1c01ff2bfa466dba5ee904820a24e0c8bc9e6a59772",
+      "size": 1447,
+      "added": "2026-12-23",
+      "by": "Scroutop",
+      "preview": "previews/axe_scroutopia_v2_3.png"
+    },
+    {
+      "id": "sword_scroutopia_v2_3",
+      "category": "sword",
+      "name": "Scroutopia v2.3",
+      "sha256": "ff062489983197dc48fd97b79120a3540ed7db3108e8e6a7139ff8d7c9ed4b3b",
+      "size": 3117,
+      "added": "2026-12-23",
+      "by": "Scroutop",
+      "preview": "previews/sword_scroutopia_v2_3.png"
+    },
+    {
+      "id": "pearl_scroutopia_v2_3",
+      "category": "pearl",
+      "name": "Scroutopia v2.3",
+      "sha256": "0460985909d1889a9d7543fdefc64d864eee3a2a83136225c2debf038535bae4",
+      "size": 627,
+      "added": "2026-12-23",
+      "by": "Scroutop",
+      "preview": "previews/pearl_scroutopia_v2_3.png"
+    },
+    {
+      "id": "gap_scroutopia_v2_3",
+      "category": "gap",
+      "name": "Scroutopia v2.3",
+      "sha256": "2c063b558d81f60eb6a529071b1bf2f45f34e1d0075d8f884209d9d4663a44f6",
+      "size": 683,
+      "added": "2026-12-23",
+      "by": "Scroutop",
+      "preview": "previews/gap_scroutopia_v2_3.png"
+    },
+    {
+      "id": "armor_scroutopia_v2_3",
+      "category": "armor",
+      "name": "Scroutopia v2.3",
+      "sha256": "de02719edd4197c964911e427dcc9ee1bb8f5e7c582fa91276c3faf65c73c9e6",
+      "size": 8343,
+      "added": "2026-12-23",
+      "by": "Scroutop",
+      "preview": "previews/armor_scroutopia_v2_3.png"
+    },
+    {
+      "id": "totem_scroutopia_v2_3",
+      "category": "totem",
+      "name": "Scroutopia v2.3",
+      "sha256": "344d50210ed7fe95930a51638be26299ee66d35907ccc621c1cfff9caff40b4d",
+      "size": 767,
+      "added": "2026-12-23",
+      "by": "Scroutop",
+      "preview": "previews/totem_scroutopia_v2_3.png"
+    },
+    {
+      "id": "sword_shorterswords",
+      "category": "sword",
+      "name": "shorterswords",
+      "sha256": "11888bb6125c31d3e3a4073b7e8a74970eb2258aabff330e0ca2ed8a749a6191",
+      "size": 3626,
+      "added": "2026-12-23",
+      "preview": "previews/sword_shorterswords.png"
+    },
+    {
+      "id": "totem_small_held_items_v2_0_1",
+      "category": "totem",
+      "name": "Small Held Items v2.0.1",
+      "sha256": "a38c0bbd4cfd62815382baa8bda02a446cc4ea5e30f68f64c99b7b9d3cb01b25",
+      "size": 576,
+      "added": "2026-12-23",
+      "by": "Bluebird, Icon: Zoovadude",
+      "preview": "previews/totem_small_held_items_v2_0_1.png"
+    },
+    {
+      "id": "shield_small_held_items_v2_0_1",
+      "category": "shield",
+      "name": "Small Held Items v2.0.1",
+      "sha256": "7b0b9fc3475f221e2c60c287d9cc6a857be39b982b584bf91be4f41cc946c254",
+      "size": 1065,
+      "added": "2026-12-23",
+      "by": "Bluebird, Icon: Zoovadude",
+      "preview": "previews/shield_small_held_items_v2_0_1.png"
+    },
+    {
+      "id": "totem_smaller_totem",
+      "category": "totem",
+      "name": "Smaller Totem",
+      "sha256": "7e395e90a7d923c12b2ba5fb10643ffb6697f80a32be0ec5ffa968c1a6f7c7c2",
+      "size": 939,
+      "added": "2026-12-23",
+      "by": "Reverseeh",
+      "preview": "previews/totem_smaller_totem.png"
+    },
+    {
+      "id": "totem_small_shield_totem_2_11",
+      "category": "totem",
+      "name": "Small Shield & Totem 2.11",
+      "sha256": "63fc8523112f427103b61cef7b59827f902a38eacb0322444698945b2e190aef",
+      "size": 557,
+      "added": "2026-12-23",
+      "by": "blobh",
+      "preview": "previews/totem_small_shield_totem_2_11.png"
+    },
+    {
+      "id": "shield_small_shield_totem_2_11",
+      "category": "shield",
+      "name": "Small Shield & Totem 2.11",
+      "sha256": "3e3c230ad1079434e1469ed9a20ac426bcf2124f952338cd2ad5ab9e6de09672",
+      "size": 1019,
+      "added": "2026-12-23",
+      "by": "blobh",
+      "preview": "previews/shield_small_shield_totem_2_11.png"
+    },
+    {
+      "id": "rails_void_32x",
+      "category": "rails",
+      "name": "Void 32x",
+      "sha256": "a5b241a1b5f8a08869185ee99ae719acb6828b85f0a0f02efc11c9cbdc494758",
+      "size": 4759,
+      "added": "2026-12-23",
+      "by": "chronicaly",
+      "preview": "previews/rails_void_32x.png"
+    },
+    {
+      "id": "deepslate_void_32x",
+      "category": "deepslate",
+      "name": "Void 32x",
+      "sha256": "06c28026009d4aa39c88dd31ff2fb05438d8429d600807c8664d31c13bfdbebc",
+      "size": 16655,
+      "added": "2026-12-23",
+      "by": "chronicaly",
+      "preview": "previews/deepslate_void_32x.png"
+    },
+    {
+      "id": "cobweb_void_32x",
+      "category": "cobweb",
+      "name": "Void 32x",
+      "sha256": "ea7dbdaaccf6e31d35adc04225086cd71c6aead6476df8f3e516b8a0e4b9fd12",
+      "size": 4596,
+      "added": "2026-12-23",
+      "by": "chronicaly",
+      "preview": "previews/cobweb_void_32x.png"
+    },
+    {
+      "id": "obsidian_void_32x",
+      "category": "obsidian",
+      "name": "Void 32x",
+      "sha256": "db55891217f3a8dce68981d4467e34dafbecbe21491d5a66f2ece7c230382c2f",
+      "size": 3670,
+      "added": "2026-12-23",
+      "by": "chronicaly",
+      "preview": "previews/obsidian_void_32x.png"
+    },
+    {
+      "id": "fire_void_32x",
+      "category": "fire",
+      "name": "Void 32x",
+      "sha256": "d29600510d5d2fbc461e5b3264e2fdd95ee1c1569dc14378958b24f38ce8acba",
+      "size": 33717,
+      "added": "2026-12-23",
+      "by": "chronicaly",
+      "preview": "previews/fire_void_32x.png"
+    },
+    {
+      "id": "glowstone_void_32x",
+      "category": "glowstone",
+      "name": "Void 32x",
+      "sha256": "2550a3eb2450bf0377d2f66d0d3ec882568d7a3f6a433c513e2543f7370d787d",
+      "size": 861,
+      "added": "2026-12-23",
+      "by": "chronicaly",
+      "preview": "previews/glowstone_void_32x.png"
+    },
+    {
+      "id": "anchor_void_32x",
+      "category": "anchor",
+      "name": "Void 32x",
+      "sha256": "a3bb8358ac465e825f08ca020a17a814c23ccd908bebfb66a02834e2c9621c99",
+      "size": 44097,
+      "added": "2026-12-23",
+      "by": "chronicaly",
+      "preview": "previews/anchor_void_32x.png"
+    },
+    {
+      "id": "stone_void_32x",
+      "category": "stone",
+      "name": "Void 32x",
+      "sha256": "d513d673da327cc97cc022d0b3631d4b4c8332e74064539dbafa5b87c63d3f63",
+      "size": 707,
+      "added": "2026-12-23",
+      "by": "chronicaly",
+      "preview": "previews/stone_void_32x.png"
+    },
+    {
+      "id": "tntcart_void_32x",
+      "category": "tntcart",
+      "name": "Void 32x",
+      "sha256": "0cc4932e6db8c99c74dc2417aef56c52e38973f91f32eed26a95a0a623cdf5b2",
+      "size": 3907,
+      "added": "2026-12-23",
+      "by": "chronicaly",
+      "preview": "previews/tntcart_void_32x.png"
+    },
+    {
+      "id": "crystal_void_32x",
+      "category": "crystal",
+      "name": "Void 32x",
+      "sha256": "e765cb32bb14edc4348584c7689c0d902991f5743af778a601370c9268f1ce9e",
+      "size": 10602,
+      "added": "2026-12-23",
+      "by": "chronicaly",
+      "preview": "previews/crystal_void_32x.png"
+    },
+    {
+      "id": "armor_void_32x",
+      "category": "armor",
+      "name": "Void 32x",
+      "sha256": "d2c4e8a0f2c7af6a3cf5b551b0bbeb12d6552d37b92ef82c21fbc755f2f848eb",
+      "size": 35860,
+      "added": "2026-12-23",
+      "by": "chronicaly",
+      "preview": "previews/armor_void_32x.png"
+    },
+    {
+      "id": "elytra_void_32x",
+      "category": "elytra",
+      "name": "Void 32x",
+      "sha256": "caf28b6914518fdb8a0a0a6bb55c6fae10309aff061889fd0f32ec4285a17c32",
+      "size": 3670,
+      "added": "2026-12-23",
+      "by": "chronicaly",
+      "preview": "previews/elytra_void_32x.png"
+    },
+    {
+      "id": "windcharge_void_32x",
+      "category": "windcharge",
+      "name": "Void 32x",
+      "sha256": "bc11b694ecf68e257484be4695099add443a3eb2d6ae777f252065941f354b64",
+      "size": 1468,
+      "added": "2026-12-23",
+      "by": "chronicaly",
+      "preview": "previews/windcharge_void_32x.png"
+    },
+    {
+      "id": "shield_void_32x",
+      "category": "shield",
+      "name": "Void 32x",
+      "sha256": "ecd619f63300e561dc6407ee5fb0e1dcc1128268cde587bf2df2587bd97c43f6",
+      "size": 29300,
+      "added": "2026-12-23",
+      "by": "chronicaly",
+      "preview": "previews/shield_void_32x.png"
+    },
+    {
+      "id": "trident_void_32x",
+      "category": "trident",
+      "name": "Void 32x",
+      "sha256": "1979c4f6ae7a2fede4f61f649bb8ce1ac16932e985e5338dd25c07078fa30407",
+      "size": 1465,
+      "added": "2026-12-23",
+      "by": "chronicaly",
+      "preview": "previews/trident_void_32x.png"
+    },
+    {
+      "id": "font_void_32x",
+      "category": "font",
+      "name": "Void 32x",
+      "sha256": "a4ecb5e4f1e79a7eb4ec790df66700b928aee2988272f0b04d0200af88d6a0ef",
+      "size": 111103,
+      "added": "2026-12-23",
+      "by": "chronicaly",
+      "preview": "previews/font_void_32x.png"
+    },
+    {
+      "id": "inventory_void_32x",
+      "category": "inventory",
+      "name": "Void 32x",
+      "sha256": "c028e46bf5fd6c4bd60cb3bed0f75f6e6b2751003beb18a583281d54f29908c4",
+      "size": 8477,
+      "added": "2026-12-23",
+      "by": "chronicaly",
+      "preview": "previews/inventory_void_32x.png"
+    },
+    {
+      "id": "crosshair_void_32x",
+      "category": "crosshair",
+      "name": "Void 32x",
+      "sha256": "b6eae9e3fd280760a6924d4ed9fc3a0817d5590e110a13dd17cead70dc3275f1",
+      "size": 502,
+      "added": "2026-12-23",
+      "by": "chronicaly",
+      "preview": "previews/crosshair_void_32x.png"
+    },
+    {
+      "id": "hearts_void_32x",
+      "category": "hearts",
+      "name": "Void 32x",
+      "sha256": "f09d6a4329cef4e37e4a61b44b4a2d386d468cd39058993de29e7a4885dbd454",
+      "size": 26337,
+      "added": "2026-12-23",
+      "by": "chronicaly",
+      "preview": "previews/hearts_void_32x.png"
+    },
+    {
+      "id": "hotbar_void_32x",
+      "category": "hotbar",
+      "name": "Void 32x",
+      "sha256": "96a24380729450d5ae0a100212bcd3653e006f227d70bfadf5b32de507c24cd0",
+      "size": 5196,
+      "added": "2026-12-23",
+      "by": "chronicaly",
+      "preview": "previews/hotbar_void_32x.png"
+    },
+    {
+      "id": "axe_void_32x",
+      "category": "axe",
+      "name": "Void 32x",
+      "sha256": "2d9cd3b0a1e307c5b97d95a6f5ee084d6a29b63fa802d54825fcf9045ca60e4b",
+      "size": 4091,
+      "added": "2026-12-23",
+      "by": "chronicaly",
+      "preview": "previews/axe_void_32x.png"
+    },
+    {
+      "id": "pickaxe_void_32x",
+      "category": "pickaxe",
+      "name": "Void 32x",
+      "sha256": "f4e82b0dc41a0004c0f365732cbcabc3b4c5fbfd2005a33f04e6ad169187d8c7",
+      "size": 4774,
+      "added": "2026-12-23",
+      "by": "chronicaly",
+      "preview": "previews/pickaxe_void_32x.png"
+    },
+    {
+      "id": "sword_void_32x",
+      "category": "sword",
+      "name": "Void 32x",
+      "sha256": "4f660e8323a6e0ee39b836977ab54255d90f6c99bd5cf9c6f4a7b7b5691349cb",
+      "size": 4197,
+      "added": "2026-12-23",
+      "by": "chronicaly",
+      "preview": "previews/sword_void_32x.png"
+    },
+    {
+      "id": "pearl_void_32x",
+      "category": "pearl",
+      "name": "Void 32x",
+      "sha256": "7b8e4f82e35acda2ee37b5f2d88b950e8c7b7a124b5b9aebed1a77b5b414eac2",
+      "size": 1785,
+      "added": "2026-12-23",
+      "by": "chronicaly",
+      "preview": "previews/pearl_void_32x.png"
+    },
+    {
+      "id": "xpbottle_void_32x",
+      "category": "xpbottle",
+      "name": "Void 32x",
+      "sha256": "6ac6d1b9fa3547cf0eab57e3f078036ae52383d1ff2fd2d137e69c2190293999",
+      "size": 2112,
+      "added": "2026-12-23",
+      "by": "chronicaly",
+      "preview": "previews/xpbottle_void_32x.png"
+    },
+    {
+      "id": "gap_void_32x",
+      "category": "gap",
+      "name": "Void 32x",
+      "sha256": "b4e6302b5e8196a3a9422f111650199a6cc89c607c3772c3a05e96165def4c94",
+      "size": 2177,
+      "added": "2026-12-23",
+      "by": "chronicaly",
+      "preview": "previews/gap_void_32x.png"
+    },
+    {
+      "id": "mace_void_32x",
+      "category": "mace",
+      "name": "Void 32x",
+      "sha256": "5e5b6f6ffecbb900efcec46236d5b27d144b101302c67ad7dd538eb3ae8b21b2",
+      "size": 1078,
+      "added": "2026-12-23",
+      "by": "chronicaly",
+      "preview": "previews/mace_void_32x.png"
+    },
+    {
+      "id": "totem_void_32x",
+      "category": "totem",
+      "name": "Void 32x",
+      "sha256": "8c1000e2dd0aa7c88abe1eb9dea3a3305bab526dfe00875845d13ab01be96de7",
+      "size": 2928,
+      "added": "2026-12-23",
+      "by": "chronicaly",
+      "preview": "previews/totem_void_32x.png"
+    },
+    {
       "id": "anchor_usecw_light_purple_1",
       "category": "anchor",
       "name": "UseCW Light Purple 1",
